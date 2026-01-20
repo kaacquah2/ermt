@@ -1,0 +1,428 @@
+# API index (generated)
+
+Generated: 2026-01-19T21:59:27.803Z
+
+Count: 140
+
+## Endpoints
+
+- `/api/admin/password-policy`
+  - file: `app/api/admin/password-policy/route.ts`
+  - permissions: `manage-settings`
+- `/api/admin/sessions`
+  - file: `app/api/admin/sessions/route.ts`
+  - permissions: `manage-users`
+- `/api/admin/sessions/[id]`
+  - file: `app/api/admin/sessions/[id]/route.ts`
+  - permissions: `manage-users`
+- `/api/admin/sessions/[id]/revoke-all`
+  - file: `app/api/admin/sessions/[id]/revoke-all/route.ts`
+  - permissions: `manage-users`
+- `/api/admin/settings`
+  - file: `app/api/admin/settings/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/alerts/run`
+  - file: `app/api/alerts/run/route.ts`
+  - permissions: `run-alerts`
+- `/api/audit-logs`
+  - file: `app/api/audit-logs/route.ts`
+  - permissions: `view-audit-logs`
+- `/api/audit-logs/user`
+  - file: `app/api/audit-logs/user/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/[...nextauth]`
+  - file: `app/api/auth/[...nextauth]/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/2fa/setup`
+  - file: `app/api/auth/2fa/setup/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/2fa/verify`
+  - file: `app/api/auth/2fa/verify/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/check-device`
+  - file: `app/api/auth/check-device/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/check-password-reset`
+  - file: `app/api/auth/check-password-reset/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/password-reset/request`
+  - file: `app/api/auth/password-reset/request/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/password-reset/reset`
+  - file: `app/api/auth/password-reset/reset/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/resend-device-otp`
+  - file: `app/api/auth/resend-device-otp/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/set-password`
+  - file: `app/api/auth/set-password/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/step-up/request`
+  - file: `app/api/auth/step-up/request/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/step-up/verify`
+  - file: `app/api/auth/step-up/verify/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/verify-device`
+  - file: `app/api/auth/verify-device/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/auth/verify-email`
+  - file: `app/api/auth/verify-email/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/bank/escrow-deposits`
+  - file: `app/api/bank/escrow-deposits/route.ts`
+  - permissions: `process-payment`
+- `/api/bank/fund-releases`
+  - file: `app/api/bank/fund-releases/route.ts`
+  - permissions: `process-payment`
+- `/api/bank/transaction-references`
+  - file: `app/api/bank/transaction-references/route.ts`
+  - permissions: `process-payment`
+- `/api/buyers`
+  - file: `app/api/buyers/route.ts`
+  - permissions: `create-contract`, `view-contracts`
+- `/api/buyers/[id]`
+  - file: `app/api/buyers/[id]/route.ts`
+  - permissions: `delete-contract`, `edit-contract`, `view-contracts`
+- `/api/buyers/[id]/kyc`
+  - file: `app/api/buyers/[id]/kyc/route.ts`
+  - permissions: `manage-kyc`
+- `/api/companies`
+  - file: `app/api/companies/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/companies/[id]`
+  - file: `app/api/companies/[id]/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/compliance/certificates`
+  - file: `app/api/compliance/certificates/route.ts`
+  - permissions: `verify-document`, `view-documents`
+- `/api/compliance/permits`
+  - file: `app/api/compliance/permits/route.ts`
+  - permissions: `verify-document`, `view-documents`
+- `/api/compliance/regulator-certificates/[documentId]`
+  - file: `app/api/compliance/regulator-certificates/[documentId]/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/compliance/regulator-permits`
+  - file: `app/api/compliance/regulator-permits/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/contracts`
+  - file: `app/api/contracts/route.ts`
+  - permissions: `create-contract`, `view-contracts`
+- `/api/contracts/[id]`
+  - file: `app/api/contracts/[id]/route.ts`
+  - permissions: `delete-contract`, `edit-contract`, `view-contracts`
+- `/api/contracts/[id]/approvals`
+  - file: `app/api/contracts/[id]/approvals/route.ts`
+  - permissions: `view-contracts`
+- `/api/contracts/[id]/approve`
+  - file: `app/api/contracts/[id]/approve/route.ts`
+  - permissions: `approve-contract`
+- `/api/contracts/[id]/buyer-sign`
+  - file: `app/api/contracts/[id]/buyer-sign/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/contracts/[id]/producer-accept`
+  - file: `app/api/contracts/[id]/producer-accept/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/contracts/[id]/producer-reject`
+  - file: `app/api/contracts/[id]/producer-reject/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/contracts/[id]/reject`
+  - file: `app/api/contracts/[id]/reject/route.ts`
+  - permissions: `approve-contract`
+- `/api/contracts/pending-approvals`
+  - file: `app/api/contracts/pending-approvals/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/dashboard/ceo-analytics`
+  - file: `app/api/dashboard/ceo-analytics/route.ts`
+  - permissions: `view-dashboard`
+- `/api/dashboard/contracts-summary`
+  - file: `app/api/dashboard/contracts-summary/route.ts`
+  - permissions: `view-dashboard`
+- `/api/dashboard/financial-summary`
+  - file: `app/api/dashboard/financial-summary/route.ts`
+  - permissions: `view-dashboard`
+- `/api/dashboard/shipments-summary`
+  - file: `app/api/dashboard/shipments-summary/route.ts`
+  - permissions: `view-dashboard`
+- `/api/dashboard/stats`
+  - file: `app/api/dashboard/stats/route.ts`
+  - permissions: `view-dashboard`
+- `/api/data-management/archive`
+  - file: `app/api/data-management/archive/route.ts`
+  - permissions: `delete-contract`
+- `/api/data-management/duplicates`
+  - file: `app/api/data-management/duplicates/route.ts`
+  - permissions: `create-buyer`, `create-producer`, `view-buyers`, `view-producers`
+- `/api/data-management/import`
+  - file: `app/api/data-management/import/route.ts`
+  - permissions: `create-buyer`, `create-contract`
+- `/api/devices/[id]/trust`
+  - file: `app/api/devices/[id]/trust/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/documents`
+  - file: `app/api/documents/route.ts`
+  - permissions: `upload-document`, `view-documents`
+- `/api/documents/[id]`
+  - file: `app/api/documents/[id]/route.ts`
+  - permissions: `upload-document`, `view-documents`
+- `/api/documents/[id]/download`
+  - file: `app/api/documents/[id]/download/route.ts`
+  - permissions: `view-documents`
+- `/api/documents/[id]/verify`
+  - file: `app/api/documents/[id]/verify/route.ts`
+  - permissions: `verify-document`
+- `/api/documents/upload`
+  - file: `app/api/documents/upload/route.ts`
+  - permissions: `upload-document`
+- `/api/dual-control/[id]/approve`
+  - file: `app/api/dual-control/[id]/approve/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/dual-control/[id]/reject`
+  - file: `app/api/dual-control/[id]/reject/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/dual-control/pending`
+  - file: `app/api/dual-control/pending/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/dual-control/request`
+  - file: `app/api/dual-control/request/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/email/send`
+  - file: `app/api/email/send/route.ts`
+  - permissions: `send-email`
+- `/api/export/csv`
+  - file: `app/api/export/csv/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/export/custom-report`
+  - file: `app/api/export/custom-report/route.ts`
+  - permissions: `view-reports`
+- `/api/export/pdf/contract/[id]`
+  - file: `app/api/export/pdf/contract/[id]/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/export/pdf/invoice/[id]`
+  - file: `app/api/export/pdf/invoice/[id]/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/export/schedule`
+  - file: `app/api/export/schedule/route.ts`
+  - permissions: `view-reports`
+- `/api/export/schedule/[id]`
+  - file: `app/api/export/schedule/[id]/route.ts`
+  - permissions: `view-reports`
+- `/api/exports/cases`
+  - file: `app/api/exports/cases/route.ts`
+  - permissions: `create-export-case`, `view-export-cases`
+- `/api/exports/cases/[id]`
+  - file: `app/api/exports/cases/[id]/route.ts`
+  - permissions: `edit-export-case`, `view-export-cases`
+- `/api/exports/cases/[id]/checklist`
+  - file: `app/api/exports/cases/[id]/checklist/route.ts`
+  - permissions: `view-export-cases`
+- `/api/exports/cases/[id]/customs-declaration`
+  - file: `app/api/exports/cases/[id]/customs-declaration/route.ts`
+  - permissions: `create-customs-declaration`, `view-export-cases`
+- `/api/exports/cases/[id]/steps`
+  - file: `app/api/exports/cases/[id]/steps/route.ts`
+  - permissions: `complete-export-case-step`, `view-export-cases`
+- `/api/integrations/calendar/events`
+  - file: `app/api/integrations/calendar/events/route.ts`
+  - permissions: `create-contract`
+- `/api/integrations/government/permits/[permitId]`
+  - file: `app/api/integrations/government/permits/[permitId]/route.ts`
+  - permissions: `view-contracts`
+- `/api/integrations/government/permits/apply`
+  - file: `app/api/integrations/government/permits/apply/route.ts`
+  - permissions: `create-contract`
+- `/api/integrations/payment/process`
+  - file: `app/api/integrations/payment/process/route.ts`
+  - permissions: `process-payment`
+- `/api/integrations/shipping/rates`
+  - file: `app/api/integrations/shipping/rates/route.ts`
+  - permissions: `view-shipments`
+- `/api/integrations/shipping/tracking/[trackingNumber]`
+  - file: `app/api/integrations/shipping/tracking/[trackingNumber]/route.ts`
+  - permissions: `view-shipments`
+- `/api/integrations/status`
+  - file: `app/api/integrations/status/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/inventory`
+  - file: `app/api/inventory/route.ts`
+  - permissions: `edit-producer`, `view-producers`
+- `/api/inventory/[id]`
+  - file: `app/api/inventory/[id]/route.ts`
+  - permissions: `edit-producer`, `view-producers`
+- `/api/inventory/[id]/reserve`
+  - file: `app/api/inventory/[id]/reserve/route.ts`
+  - permissions: `create-contract`
+- `/api/inventory/producer/[producerId]`
+  - file: `app/api/inventory/producer/[producerId]/route.ts`
+  - permissions: `view-producers`
+- `/api/invoices`
+  - file: `app/api/invoices/route.ts`
+  - permissions: `create-invoice`, `view-invoices`
+- `/api/invoices/[id]`
+  - file: `app/api/invoices/[id]/route.ts`
+  - permissions: `delete-contract`, `edit-invoice`, `view-invoices`
+- `/api/invoices/[id]/mark-paid`
+  - file: `app/api/invoices/[id]/mark-paid/route.ts`
+  - permissions: `process-payment`
+- `/api/invoices/[id]/send`
+  - file: `app/api/invoices/[id]/send/route.ts`
+  - permissions: `edit-invoice`
+- `/api/messages`
+  - file: `app/api/messages/route.ts`
+  - permissions: `send-message`, `view-messages`
+- `/api/messages/[id]`
+  - file: `app/api/messages/[id]/route.ts`
+  - permissions: `view-messages`
+- `/api/messages/[id]/read`
+  - file: `app/api/messages/[id]/read/route.ts`
+  - permissions: `view-messages`
+- `/api/messages/stream`
+  - file: `app/api/messages/stream/route.ts`
+  - permissions: `view-messages`
+- `/api/notifications`
+  - file: `app/api/notifications/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/notifications/[id]`
+  - file: `app/api/notifications/[id]/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/notifications/mark-all-read`
+  - file: `app/api/notifications/mark-all-read/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/notifications/stream`
+  - file: `app/api/notifications/stream/route.ts`
+  - permissions: `view-notifications`
+- `/api/operations/inventory-readiness`
+  - file: `app/api/operations/inventory-readiness/route.ts`
+  - permissions: `view-contracts`
+- `/api/operations/producer-capacity`
+  - file: `app/api/operations/producer-capacity/route.ts`
+  - permissions: `view-producers`
+- `/api/payments`
+  - file: `app/api/payments/route.ts`
+  - permissions: `process-payment`
+- `/api/payments/[id]`
+  - file: `app/api/payments/[id]/route.ts`
+  - permissions: `process-payment`
+- `/api/payments/invoice/[invoiceId]`
+  - file: `app/api/payments/invoice/[invoiceId]/route.ts`
+  - permissions: `process-payment`
+- `/api/producer/production-logs`
+  - file: `app/api/producer/production-logs/route.ts`
+  - permissions: `create-production-log`, `view-production-logs`
+- `/api/producer/production-logs/[id]`
+  - file: `app/api/producer/production-logs/[id]/route.ts`
+  - permissions: `delete-production-log`, `edit-production-log`, `view-production-logs`
+- `/api/producer/production-logs/[id]/evidence`
+  - file: `app/api/producer/production-logs/[id]/evidence/route.ts`
+  - permissions: `edit-production-log`
+- `/api/producers`
+  - file: `app/api/producers/route.ts`
+  - permissions: `create-producer`, `view-producers`
+- `/api/producers/[id]`
+  - file: `app/api/producers/[id]/route.ts`
+  - permissions: `delete-producer`, `edit-producer`, `view-producers`
+- `/api/reminders`
+  - file: `app/api/reminders/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/reminders/[id]`
+  - file: `app/api/reminders/[id]/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/sales/buyer-pipeline`
+  - file: `app/api/sales/buyer-pipeline/route.ts`
+  - permissions: `view-contracts`
+- `/api/sales/commodities`
+  - file: `app/api/sales/commodities/route.ts`
+  - permissions: `view-contracts`
+- `/api/sales/pricing-history`
+  - file: `app/api/sales/pricing-history/route.ts`
+  - permissions: `view-contracts`
+- `/api/sessions`
+  - file: `app/api/sessions/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/sessions/activity`
+  - file: `app/api/sessions/activity/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/shipments`
+  - file: `app/api/shipments/route.ts`
+  - permissions: `create-shipment`, `view-shipments`
+- `/api/shipments/[id]`
+  - file: `app/api/shipments/[id]/route.ts`
+  - permissions: `delete-contract`, `edit-shipment`, `view-shipments`
+- `/api/shipments/[id]/batches/link`
+  - file: `app/api/shipments/[id]/batches/link/route.ts`
+  - permissions: `link-batch-shipment`
+- `/api/shipments/tracking/stream`
+  - file: `app/api/shipments/tracking/stream/route.ts`
+  - permissions: `view-shipments`
+- `/api/tasks`
+  - file: `app/api/tasks/route.ts`
+  - permissions: `create-task`, `view-tasks`
+- `/api/tasks/[id]`
+  - file: `app/api/tasks/[id]/route.ts`
+  - permissions: `edit-task`, `view-tasks`
+- `/api/today`
+  - file: `app/api/today/route.ts`
+  - permissions: `view-audit-logs`, `view-dashboard`
+- `/api/user-requests`
+  - file: `app/api/user-requests/route.ts`
+  - permissions: `manage-users`
+- `/api/user-requests/[id]`
+  - file: `app/api/user-requests/[id]/route.ts`
+  - permissions: `manage-users`
+- `/api/user-requests/[id]/activate`
+  - file: `app/api/user-requests/[id]/activate/route.ts`
+  - permissions: (none detected via static scan)
+- `/api/user-requests/[id]/approve`
+  - file: `app/api/user-requests/[id]/approve/route.ts`
+  - permissions: `manage-users`
+- `/api/user-requests/[id]/compliance-review`
+  - file: `app/api/user-requests/[id]/compliance-review/route.ts`
+  - permissions: `manage-users`
+- `/api/user-requests/[id]/provision`
+  - file: `app/api/user-requests/[id]/provision/route.ts`
+  - permissions: `manage-users`
+- `/api/user-requests/[id]/reject`
+  - file: `app/api/user-requests/[id]/reject/route.ts`
+  - permissions: `manage-users`
+- `/api/users`
+  - file: `app/api/users/route.ts`
+  - permissions: `manage-users`
+- `/api/users/[id]`
+  - file: `app/api/users/[id]/route.ts`
+  - permissions: `manage-users`
+- `/api/users/[id]/force-password-reset`
+  - file: `app/api/users/[id]/force-password-reset/route.ts`
+  - permissions: `manage-users`
+- `/api/users/[id]/password`
+  - file: `app/api/users/[id]/password/route.ts`
+  - permissions: `manage-users`
+- `/api/users/[id]/role`
+  - file: `app/api/users/[id]/role/route.ts`
+  - permissions: `manage-users`
+- `/api/warehouse/batches`
+  - file: `app/api/warehouse/batches/route.ts`
+  - permissions: `view-warehouse-intakes`
+- `/api/warehouse/batches/[id]`
+  - file: `app/api/warehouse/batches/[id]/route.ts`
+  - permissions: `view-warehouse-intakes`
+- `/api/warehouse/batches/[id]/adjust`
+  - file: `app/api/warehouse/batches/[id]/adjust/route.ts`
+  - permissions: `create-batch-adjustment`
+- `/api/warehouse/intakes`
+  - file: `app/api/warehouse/intakes/route.ts`
+  - permissions: `create-warehouse-intake`, `view-warehouse-intakes`
+- `/api/warehouse/intakes/[id]`
+  - file: `app/api/warehouse/intakes/[id]/route.ts`
+  - permissions: `edit-warehouse-intake`, `view-warehouse-intakes`
+- `/api/warehouse/intakes/[id]/batches`
+  - file: `app/api/warehouse/intakes/[id]/batches/route.ts`
+  - permissions: `create-warehouse-batch`
+- `/api/warehouse/intakes/[id]/weighbridge`
+  - file: `app/api/warehouse/intakes/[id]/weighbridge/route.ts`
+  - permissions: `create-weighbridge-record`
+- `/api/warehouse/reports/shrinkage`
+  - file: `app/api/warehouse/reports/shrinkage/route.ts`
+  - permissions: `view-warehouse-reports`
+- `/api/warehouses`
+  - file: `app/api/warehouses/route.ts`
+  - permissions: `manage-warehouses`, `view-warehouse-intakes`, `view-warehouses`
